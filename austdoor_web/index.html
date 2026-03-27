@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austdoor Marketing - Toàn diện AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Shell -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 12L12 22L22 12L12 2Z" fill="#7c3aed"/>
+                        <circle cx="12" cy="12" r="4" fill="white"/>
+                    </svg>
+                    <span class="logo-text">AUSTDOOR</span>
+                </div>
+                <div class="tagline">Một nền tảng. Mọi công cụ sáng tạo.</div>
+            </div>
+            
+            <div class="sidebar-scrollable">
+                <nav class="sidebar-nav">
+                    <ul class="nav-group">
+                        <li><a href="#home" class="nav-link active">🏠 Trang chủ</a></li>
+                        <li><a href="#chat" class="nav-link">💬 Chat với Austdoor</a></li>
+                        <li><a href="#assistants" class="nav-link">👥 Trợ lý của tôi</a></li>
+                        <li><a href="#calendar" class="nav-link">📅 Lịch content</a></li>
+                        <li><a href="#history" class="nav-link">🕒 Lịch sử</a></li>
+                    </ul>
+
+                    <div class="nav-section-title">BỘ CÔNG CỤ</div>
+                    <ul class="nav-group">
+                        <li><a href="#marketing" class="nav-link">📄 Austdoor Marketing</a></li>
+                        <li><a href="#content-factory" class="nav-link">📝 Xưởng nội dung</a></li>
+                        <li><a href="#images" class="nav-link">🖼️ Austdoor Hình ảnh</a></li>
+                        <li><a href="#video" class="nav-link">🎥 Austdoor Video</a></li>
+                        <li><a href="#effects" class="nav-link">✨ Hiệu ứng AI</a></li>
+                        <li><a href="#audio" class="nav-link">🎵 Austdoor Âm thanh</a></li>
+                        <li><a href="#utils" class="nav-link">⚡ Tiện ích AI</a></li>
+                    </ul>
+
+                    <div class="nav-section-title">CÔNG CỤ NÂNG CAO</div>
+                    <ul class="nav-group">
+                        <li><a href="#medialab" class="nav-link">📂 Xưởng media <span class="badge badge-purple">NEW</span></a></li>
+                        <li><a href="#ai-avatar" class="nav-link">👤 AI avatar <span class="badge badge-purple">NEW</span></a></li>
+                    </ul>
+                </nav>
+            </div>
+            
+            <div style="padding: 20px; border-top: 1px solid var(--border);">
+                <div class="nav-section-title" style="margin: 0 0 12px 0;">HỖ TRỢ & KHÁC</div>
+                <ul class="nav-group" style="margin:0;">
+                    <li><a href="#" class="nav-link" style="padding: 8px 12px; font-size: 13px;">🎓 Học viện Aiva</a></li>
+                    <li><a href="#" class="nav-link" style="padding: 8px 12px; font-size: 13px;">📖 Hướng dẫn</a></li>
+                    <li><a href="#" class="nav-link" style="padding: 8px 12px; font-size: 13px;">🤝 Affiliate</a></li>
+                    <li><a href="#" class="nav-link" style="padding: 8px 12px; font-size: 13px; color: var(--primary); font-weight:600;">✨ Aiva phiên bản 3.0</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Shell -->
+        <main class="main-workspace">
+            <header class="topbar">
+                <div class="topbar-left" style="display:flex; align-items:center; gap:20px;">
+                    <button class="menu-toggle" style="background:none; border:none; cursor:pointer; font-size:20px; color:var(--text-muted); display:flex; align-items:center;">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                    </button>
+                    <button class="btn btn-outline" style="border-radius: 8px; padding: 6px 12px; font-size: 13px; font-weight: 600; color:var(--text-dark);" title="Agent Store - Khám phá kho ứng dụng AI">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px;"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg> Agent Store
+                    </button>
+                    <div style="display:flex; gap: 16px; color: var(--text-muted); margin-left: 8px;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="cursor:pointer;" title="Workspace"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="cursor:pointer;" title="Idea Vault"><path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"></path></svg>
+                    </div>
+                </div>
+                <div class="topbar-right">
+                    <button class="btn btn-outline">👤 Đăng nhập</button>
+                    <select class="lang-selector">
+                        <option>VI</option>
+                        <option>EN</option>
+                    </select>
+                </div>
+            </header>
+
+            <!-- DOM Router Injection Point -->
+            <div id="app-content">
+                <!-- Javascript will load Pages[] here based on URL Hash -->
+            </div>
+        </main>
+        
+        <!-- Floating Support Button -->
+        <button class="btn btn-primary" style="position: fixed; bottom: 24px; right: 24px; border-radius: 99px; padding: 12px 20px; box-shadow: 0 4px 12px rgba(124, 58, 237, 0.3); z-index: 50; font-weight:600;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg> Hỗ trợ
+        </button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="pages.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

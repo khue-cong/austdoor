@@ -1,0 +1,12 @@
+nohup: ignoring input
+========================================================
+🚀 KHỞI ĐỘNG HỆ THỐNG AIVA MARKETING (AUSTDOOR WEB) 🚀
+========================================================
+✨ Khởi động Động cơ Google Vertex AI (Localhost:8000)...
+🌐 Máy chủ đang chạy tại địa chỉ: http://localhost:8080/index.html
+👉 Bấm Ctrl+C để tắt máy chủ khi không dùng nữa.
+--------------------------------------------------------
+127.0.0.1 - - [24/Mar/2026 15:32:59] "GET /pages.js HTTP/1.1" 200 -
+127.0.0.1 - - [24/Mar/2026 15:32:59] "GET /main.js HTTP/1.1" 200 -
+run.sh: line 26: 41447 Killed                  python3 -m http.server 8080
+run.sh: line 27: 41446 Killed                  nohup python3 -m uvicorn main:app --port 8000 > backend.log 2>&1  (wd: ~/Documents/adg_marketing/gcp_authen)
